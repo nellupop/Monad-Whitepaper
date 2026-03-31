@@ -1,0 +1,17 @@
+# Hardhat files
+cache/
+artifacts/
+/typechain/
+/typechain-types/
+/coverage/
+/coverage.json
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other
+.DS_Store
